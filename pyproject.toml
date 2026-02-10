@@ -1,0 +1,11 @@
+[project]
+name = "langchain-bigint-agent"
+version = "0.1.0"
+description = "LangChain agent for correct big integer arithmetic"
+requires-python = ">=3.10"
+
+dependencies = [
+  "langchain>=0.2.0",
+  "langchain-openai>=0.1.0",
+  "python-dotenv"
+]
